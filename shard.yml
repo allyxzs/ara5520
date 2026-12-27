@@ -1,0 +1,7 @@
+name: ara5520
+version: 1.0.0
+description: ARA 5520 Planner Sewage & Sanitation water agent (Crystal core, trilingual, local-first)
+authors:
+  - Allyson
+crystal: '>= 1.10.0'
+license: MIT
